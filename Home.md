@@ -8,7 +8,7 @@ If the stanford parser can not be copy into installing location. So for quick wo
 `/usr/local/lib/python3.5/dist-packages/pntl`  
 3.  if you are using Anaconda distribution python the possible location is `/home/<user_name>/anaconda3/lib/python3.5/site-packages/pntl/` (without `virtual environment`)
 4.  For Windows if you have install python in `C:` the go to the path  
-`c:\users\<user_name_here>\local\programs\python3<just_number_here>\lib\site-packages\pntl` 
+`c:\users\<user_name_here>\local\programs\python3<just_version_number_here>\lib\site-packages\pntl` 
 or for Anaconda Python distribution `C:\anaconda3\Lib\site-packages\pntl`
 
  
