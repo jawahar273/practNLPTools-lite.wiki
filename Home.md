@@ -9,6 +9,6 @@ If the stanford parser can not be copy into installing location. So for quick wo
 4.  For Windows if you have install python in `C:` the go to the path  
 `c:\users\<user_name_here>\local\programs\python3<just_number_here>\lib\site-packages\pntl` 
 or for Anaconda Python distribution `C:\anaconda3\Lib\site-packages\pntl`
-5. Or skip all the above step and assigning the location with this `annotator=Annotator();annotator.stp_dir="location_pls"`
+5. Or skip all the above step and assigning the location like this `annotator=Annotator();annotator.stp_dir="location_pls"`
  
-> Note:- In using Anaconda distribution it has its own version number so please change if you have to and change the Python version according which is present in your system. For windows there is no need to `.`(dot) in between version number of Python.
+> Note:- In Anaconda distribution it has its own version number so please change if you have to and change the Python version according which is present in your system. For windows there is no need to `.`(dot) in between version number of Python.
