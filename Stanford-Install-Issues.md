@@ -10,5 +10,8 @@ If the stanford parser can not be copy into installing location. So for quick wo
 `c:\users\<user_name_here>\local\programs\python3<just_version_number_here>\lib\site-packages\pntl` 
 or for Anaconda Python distribution `C:\anaconda3\Lib\site-packages\pntl`
 
- 
+ Eg:
+`c:\users\<user_name_here>\local\programs\python35\lib\site-packages\pntl`
+this is an example path with Python 3.5 installed in Windows system
+
 > Note:- In Anaconda distribution it has its own version number so please change if you have to and change the Python version according which is present in your system. For windows there is no need to `.`(dot) in between version number of Python.
