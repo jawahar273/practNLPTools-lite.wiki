@@ -5,7 +5,6 @@
 
 1. You cannot give sentence with '(' ')', that is left bracket aor right bracket. It will end up in returning no result. So please clean Sentences before sending to annotator.
 2. Other issue might be senna executable built for various platforms. I have not experienced it, but its highly probable. If you get this issuse:
-3. If you have issue after installed then follow my [wiki](https://github.com/jawahar273/practNLPTools-lite/wiki)
 
 Go to folder senna location
 ```c
