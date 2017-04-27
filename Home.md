@@ -1,15 +1,46 @@
 # Welcome to the practNLPTools-lite wiki!
 
-## If there is an issue in stanford parser. 
-If the stanford parser can not be copy into installing location. So for quick working on Dependence parser the one possible solution I am asking you to follow, until the issue is resolved.
-1. Assigning the location like this `annotator=Annotator();annotator.stp_dir="location_pls"` with respect to your os environment or follow the below steps
-1.  please use the this package without installing(as local package without installing) which have `stanford-parser.jar`  inside  
-2. Placing the `stanford-parser.jar` explicitly inside the installing in linux on python 3.x usual location is 
-`/usr/local/lib/python3.5/dist-packages/pntl`  
-3.  if you are using Anaconda distribution python the possible location is `/home/<user_name>/anaconda3/lib/python3.5/site-packages/pntl/` (without `virtual environment`)
-4.  For Windows if you have install python in `C:` the go to the path  
-`c:\users\<user_name_here>\local\programs\python3<just_version_number_here>\lib\site-packages\pntl` 
-or for Anaconda Python distribution `C:\anaconda3\Lib\site-packages\pntl`
 
- 
-> Note:- In Anaconda distribution it has its own version number so please change if you have to and change the Python version according which is present in your system. For windows there is no need to `.`(dot) in between version number of Python.
+## Issues
+
+1. You cannot give sentence with '(' ')', that is left bracket aor right bracket. It will end up in returning no result. So please clean Sentences before sending to annotator.
+2. Other issue might be senna executable built for various platforms. I have not experienced it, but its highly probable. If you get this issuse:
+3. If you have issue after installed then follow my [wiki](https://github.com/jawahar273/practNLPTools-lite/wiki)
+
+Go to folder senna location
+```c
+    cd senna
+    gcc -O3 -o senna-linux64 *.c  (For linux 64 bit)
+    gcc -O3 -o senna-linux32 *.c  (For linux 32 bit)
+    gcc -O3 -o senna-senna-osx *.c (For Mac)
+    *windows: I never compiled C files in Windows.*
+    python setup.py install
+```
+3. Any other, you can la la laa la laaaa to  biplab12  (A T) cse d0t iitb d0t ac d0t in or Jawahar273@gmail.com
+4. Issues with "pip install practnlptools" <- **this only for original tool**
+
+> This is not possible until a proper package release in PyPi.
+   
+  
+You might receive following Error while running:
+
+```python
+ Traceback (most recent call last):
+ File "test.py", line 3, in <module>
+    print a.getAnnotations("This is a test.")
+  File "/usr/local/lib/python3.5/dist-packages/pntl/tools.py", line 206, in getAnnotations
+    senna_tags=self.getSennaTag(sentence)
+  File "/usr/local/lib/python3.5/dist-packages/pntl/tools.py", line 88, in getSennaTag
+    p = subprocess.Popen(senna_executable,stdout=subprocess.PIPE, stdin=subprocess.PIPE)
+  File "/usr/lib/python3.5/subprocess.py", line 679, in __init__
+    errread, errwrite)
+  File "/usr/lib/python3.5/subprocess.py", line 1249, in _execute_child
+    raise child_exception
+OSError: [Errno 13] Permission denied
+```
+
+To Fix this,you can do:
+```shell
+ chmod -R +x /usr/local/lib/python3.5/dist-packages/pntl/
+ ```
+
