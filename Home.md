@@ -42,3 +42,5 @@ To Fix this,you can do:
  chmod -R +x /usr/local/lib/python3.5/dist-packages/pntl/
  ```
 
+# FileNotFoundError: [Errno 2] No such file or directory: 'java'
+If you see this error then it means that `java` JDK is not install in your local machine
